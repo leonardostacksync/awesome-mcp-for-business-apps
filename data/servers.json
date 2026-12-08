@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-05",
+  "checked": "2026-12-08",
   "categories": ["CRM", "ERP and finance", "Databases and warehouses", "Adjacent business apps", "Integration layer"],
   "kinds": {
     "vendor-hosted": "Run by the vendor. You connect to a remote endpoint.",
@@ -9,6 +9,7 @@
     "integration-layer": "Works across many connected apps, not one."
   },
   "servers": [
+    {"category":"Adjacent business apps","vendor":"FairValid","name":"FairValid MCP","kind":"vendor-hosted","covers":"Email verification, existing-job status and results, workspace credits, and separately authorized B2B contact discovery.","auth":"OAuth or a scoped API key.","notes":"Hosted service is proprietary; the public fairvalid-ai repository contains MIT integration manifests and task skills. Account required, with credit-based usage. Search for FairValid MCP for current setup instructions."},
     {"category": "CRM", "vendor": "Salesforce", "name": "Hosted MCP servers", "kind": "vendor-hosted",
      "covers": "Expose capabilities of a Salesforce org to outside AI clients.",
      "auth": "An external client app for authentication.",

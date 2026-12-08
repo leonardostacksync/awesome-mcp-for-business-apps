@@ -138,6 +138,11 @@ Types: **vendor-hosted** (remote endpoint run by the vendor), **vendor-local** (
 
 ### Adjacent business apps
 
+- **FairValid: FairValid MCP** (vendor-hosted)  
+  Covers: Email verification, existing-job status and results, workspace credits, and separately authorized B2B contact discovery.  
+  Sign-in: OAuth or a scoped API key.  
+  Note: Hosted service is proprietary; the public fairvalid-ai repository contains MIT integration manifests and task skills. Account required, with credit-based usage. Search for FairValid MCP for current setup instructions.
+
 - **Stripe: Stripe MCP server** (vendor-hosted)  
   Covers: Payments data and actions in Stripe.  
   Sign-in: OAuth or an agent API key.  
